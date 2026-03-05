@@ -16,6 +16,7 @@ return {
       "c_sharp",
       "cpp",
       "c",
+      "razor",
 
       "html",
       "css",
