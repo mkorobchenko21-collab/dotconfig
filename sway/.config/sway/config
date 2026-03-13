@@ -26,7 +26,9 @@ include /etc/sway/config-vars.d/*
 # This is commented in Debian, because the Sway wallpaper files are in a separate
 # package `sway-backgrounds`. Installing this package drops a config file to
 # /etc/sway/config.d/
-output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
+# output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
+# output */ bg /home/maximus/Pictures/wallpapers/debianlogoASCII.png fill
+
 #
 # Example configuration:
 #
@@ -281,8 +283,13 @@ bar {
 }
 
 # gaps
-gaps inner 1 
-gaps outer 1 
-smart_gaps off 
+gaps inner 2
+gaps outer 2
+smart_gaps off
+
+# class                 border  backgr. text    indicator child_border
+client.focused          #000000 #3b3b3b #ffffff  #242424 #000000
+
+client.unfocused        #0d0d0d #0d0d0d #969696 #0d0d0d #0d0d0d
 
 include /etc/sway/config.d/*
